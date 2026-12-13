@@ -44,3 +44,16 @@ h2{font-size:clamp(1.9rem,5.5vw,3rem)}
 @media(min-width:760px){nav{display:flex}.grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr);gap:28px}.sticky-cta{display:none}.site-footer{padding-bottom:34px}.foot{grid-template-columns:auto 1fr;align-items:center}.foot p:last-child{grid-column:1/-1}}
 @media(min-width:1040px){.grid{grid-template-columns:repeat(3,1fr)}.hero{min-height:min(82vh,720px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* phone */
+.header-call{margin-left:auto;display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--cream);font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.06em;font-weight:600;border:2px solid var(--gold);border-radius:8px;padding:7px 12px;background:var(--brown)}
+.header-call:hover{color:var(--gold)}
+.call-num{display:none;font-size:1rem}
+.call-ic{color:var(--gold);font-size:1.05rem}
+.btn-call{background:transparent;border-color:var(--gold)}
+.btn-call:hover{background:rgba(194,145,62,.18)}
+.foot-contact{margin:0;font-size:1rem}.foot-contact a{color:var(--cream);text-decoration:none;font-family:'Oswald',sans-serif;letter-spacing:.04em}.foot-contact a:hover{color:var(--gold)}
+.sticky-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:10px}
+.sticky-bar .sticky-cta{position:static;flex:1;box-sizing:border-box}
+.sticky-call{background:var(--brown)}
+@media(min-width:760px){.header-call{margin-left:0;order:3;border:0;background:transparent;padding:4px 0}.call-num{display:inline}.call-short{display:none}nav{order:2}.sticky-bar{display:none}}
